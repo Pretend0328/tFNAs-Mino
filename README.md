@@ -1,1 +1,1 @@
-# tFNAs-Mino
+This repository contains the R script for reanalyzing retinal single-cell RNA-seq data ([GSE183206](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE183206)), the 661W bulk RNA-seq gene count matrix, and the molecular docking inputs and results.
